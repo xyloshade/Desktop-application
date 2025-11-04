@@ -1,0 +1,12 @@
+19 August 2025
+
+- Xampp
+- Sql
+- Gawa ka muna database, click mo new tapos dapat name ng database ay "tnt_db" kasi di ka basta basta makaka import,
+hahanapin niya muna yung database na tnt_db bago ilapag yung laman sa loob, yun yung way ng pag import dito sa xampp sql
+- tapos click IMPORT, sa pinakataas bago mag settings/operation
+- tapos choose file yung database na na export.
+- tapos wala ng babaguhin, scroll down then click import lang tapos goods na.
+
+How to Import database (IF EXISTING)
+-DELETE MO NALANG YUNG TNT_DB DATABASE SA PHPMYADMIN then follo mo lang ulit yung instructions sa taas ahhahahah

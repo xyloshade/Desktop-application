@@ -1,0 +1,37 @@
+﻿Date Started 18 AUGUST 2025 - 
+
+as of 19 of August Notes
+
+TODO: RESIDENT FORM 
+
+Notes from Sancho: 
+
+DONE AUG 20 2025 - database (should be working and can submit a sentiment) (100%) pero eto nalang mostly kulang sa
+sentiment form then we can proceed na sa login form before secretary and admin. Mas maganda unahin yung login kasi
+need ipasa yung ID from login to the forms kung depending sa type of account nila. kasi may ilalgay ako na feature especially sa
+secretary or captain, na malalaman kung sino yung nag approve, deny or ignored ng mga message.
+
+- form itself (resident form) (75%) fonts and sizes, balak ko sana i customize yung radiobuttons and textboxes, ill do it soon.
+
+- logo pala di ko pa nalalagyan (DONE 21/8/25)
+
+- user friendly keyboard - (90% kulang pa ng TAB and Caps Lock pero yung caps may code na lalagay 
+naalng yung button pero tinatamad pa ko)
+
+- ok pansin ko lang, after bumukas ng form di naka auto focus sa unang textbox which is name (DONE 21/8/25)
+
+- yung ibang buttons like yung login button, once na napindot yun and naka open pa yung keyboard-on-screen, di din nawawala (pero ez lang to gawin)
+
+- oh yeah yung vertical scroll pala, gagawin here is lalabas lang yan pag lagpas na sa buong textbox yung text, like automation haha (OK NA)
+
+
+
+As of 20 of August Notes
+
+Sentiment Form:
+- Yung date sa pag submit sa database sa sentiment wala pa pero ez lang yun gawin.(DONE 21/8/25)
+
+As of 21 of August Notes
+
+Login Form
+- Mag cacapslock sa database ung acc type pag nag register (TAPOS NA)

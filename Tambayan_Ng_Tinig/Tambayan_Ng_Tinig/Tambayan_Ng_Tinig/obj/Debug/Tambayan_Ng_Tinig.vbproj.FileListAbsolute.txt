@@ -1,0 +1,808 @@
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 19 AUGUST 2025 @19_12\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig BACKUP 21 AUGUST 2025 @00_29\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig_TEST BACKUP 26 AUGUST 2025 @15_35\Tambayan_Ng_Tinig_TEST\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 AUGUST 2025 @22_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin_accounts_management.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\TEST\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\TNT SEPT 17\TNT SEPT 17\Tambayan_Ng_Tinig BACKUP 13 SEPTEMBER 2025 @01_42\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @00_35\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55\Tambayan_Ng_Tinig BACKUP 28 SEPTEMBER 2025 @13_45\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 SEPTEMBER 2025 @13_55 (1)\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 OCTOBER 2025 @15_18\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 5 OCTOBER 2025 @02_54\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 10 OCTOBER 2025 @20_28\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\code ni pancho\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251012T093552Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @01_04\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 14 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\phia\Tambayan_Ng_Tinig BACKUP 15 OCTOBER 2025 @23_10\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig-20251015T131947Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\Hapaka\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @09_16 PM\Tambayan_Ng_Tinig BACKUP 16 OCTOBER 2025 @01_54 AM\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\pachooo\Tambayan_Ng_Tinig BACKUP 19 OCTOBER 2025 @17_56\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\ang hirap shet\Tambayan_Ng_Tinig-20251022T173037Z-1-001\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\PHIAMAE\Tambayan_Ng_Tinig BACKUP 25 OCTOBER 2025 @00_39\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 27 OCTOBER 2025 @01_07\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\Desktop\Documents\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_deleted.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_deleted.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 29 OCTOBER 2025 @03_41\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_deleted.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\Downloads\Tambayan_Ng_Tinig BACKUP 1 NOVEMBER 2025 @03_08\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_deleted.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+C:\Users\WINDOWS\OneDrive\เอกสาร\Visual Studio 2008\Projects\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe.config
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.exe
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\Tambayan_Ng_Tinig.pdb
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\bin\Debug\dao.dll
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\ResolveAssemblyReference.cache
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_admin.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_captain.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSingleSentiment.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Form_PrintSummaryReport.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_deleted.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiments_list_viewer.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_login_forgot_password.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_keyboard_on_screen.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_check_sentiment_status.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_resident_reference_number.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_secretary.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_myprofile.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_sentiment_logs_view.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.Resources.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.form_message_view.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.MessageRowControl.resources
+D:\user\VB.net Project\FEZNAK ANDREI\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\Tambayan_Ng_Tinig\obj\Debug\Tambayan_Ng_Tinig.vbproj.GenerateResource.Cache

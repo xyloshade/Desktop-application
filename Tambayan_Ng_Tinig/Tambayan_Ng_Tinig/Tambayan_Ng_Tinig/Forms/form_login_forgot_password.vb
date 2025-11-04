@@ -1,0 +1,3 @@
+﻿Public Class form_login_forgot_password
+
+End Class

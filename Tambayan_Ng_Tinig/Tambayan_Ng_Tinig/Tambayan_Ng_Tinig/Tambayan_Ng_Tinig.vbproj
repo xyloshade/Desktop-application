@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{701CCC1B-DDD2-446B-AE16-AC00E74B2B35}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Tambayan_Ng_Tinig</RootNamespace>
+    <AssemblyName>Tambayan_Ng_Tinig</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Empty</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <StartupObject>Tambayan_Ng_Tinig.form_resident</StartupObject>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="adodb, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="AspNetMMCExt" />
+    <Reference Include="CppCodeProvider, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.VSDesigner, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="cscompmgd" />
+    <Reference Include="CustomMarshalers" />
+    <Reference Include="dao, Version=10.0.4504.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" />
+    <Reference Include="envdte, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.AnalysisServices.AdomdClient, Version=9.0.242.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Build.Conversion.v3.5">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="Microsoft.Build.Engine, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.SqlServer.SString, Version=9.0.242.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="stdole, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System" />
+    <Reference Include="System.AddIn">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.AddIn.Contract">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Entity">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Entity.Design">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.Services">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Services.Client">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Services.Design">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="System.Data.SqlXml" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.AccountManagement">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.DirectoryServices.Protocols" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IdentityModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.IdentityModel.Selectors">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.IO.Log">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Management.Instrumentation">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Net">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Printing">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Speech">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.DynamicData">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.DynamicData.Design">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Entity">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Entity.Design">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Extensions.Design">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="System.Web.RegularExpressions" />
+    <Reference Include="System.Web.Routing">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Presentation">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Workflow.Activities">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Workflow.ComponentModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Workflow.Runtime">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.WorkflowServices">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.XML" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\CustomCheckBox.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\CustomOblongButton.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\CustomRadioButton.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\MyGroupBox.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\MyGroupBoxWithCornerRadius.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\Admin\form_admin.Designer.vb">
+      <DependentUpon>form_admin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Admin\form_admin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Captain\form_captain.Designer.vb">
+      <DependentUpon>form_captain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Captain\form_captain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\DataSet\TambayanNgTinigDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TambayanNgTinigDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\DataSet\TambayanNgTinigDataSet.vb">
+      <DependentUpon>TambayanNgTinigDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\Form_PrintSingleSentiment.Designer.vb">
+      <DependentUpon>Form_PrintSingleSentiment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\Form_PrintSingleSentiment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\Form_PrintSummaryReport.Designer.vb">
+      <DependentUpon>Form_PrintSummaryReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\Form_PrintSummaryReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\PrintReferenceNumber.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintReferenceNumber.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\PrintSingleSentiment.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintSingleSentiment.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\CrystalReport\PrintSummaryReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintSummaryReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\form_login.Designer.vb">
+      <DependentUpon>form_login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\form_login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiments_list_viewer.Designer.vb">
+      <DependentUpon>form_sentiments_list_viewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiments_list_viewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiments_deleted.Designer.vb">
+      <DependentUpon>form_sentiments_deleted.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiments_deleted.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\FormTransition.vb" />
+    <Compile Include="Modules\form_login_forgot_password.Designer.vb">
+      <DependentUpon>form_login_forgot_password.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\form_login_forgot_password.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Misc\form_keyboard_on_screen.Designer.vb">
+      <DependentUpon>form_keyboard_on_screen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Misc\form_keyboard_on_screen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident.Designer.vb">
+      <DependentUpon>form_resident.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident_check_sentiment_status.Designer.vb">
+      <DependentUpon>form_resident_check_sentiment_status.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident_check_sentiment_status.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident_reference_number.Designer.vb">
+      <DependentUpon>form_resident_reference_number.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Resident\form_resident_reference_number.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Secretary\form_secretary.Designer.vb">
+      <DependentUpon>form_secretary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Secretary\form_secretary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiment_logs_view.Designer.vb">
+      <DependentUpon>form_sentiment_logs_view.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_sentiment_logs_view.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\mod_connection.vb" />
+    <Compile Include="Modules\mod_pubvars.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_message_view.Designer.vb">
+      <DependentUpon>form_message_view.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_message_view.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\User Control\MessageRowControl.Designer.vb">
+      <DependentUpon>MessageRowControl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\MessageRowControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\User Control\form_myprofile.Designer.vb">
+      <DependentUpon>form_myprofile.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\User Control\form_myprofile.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\Admin\form_admin.resx">
+      <DependentUpon>form_admin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Captain\form_captain.resx">
+      <DependentUpon>form_captain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CrystalReport\Form_PrintSingleSentiment.resx">
+      <DependentUpon>Form_PrintSingleSentiment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CrystalReport\Form_PrintSummaryReport.resx">
+      <DependentUpon>Form_PrintSummaryReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CrystalReport\PrintReferenceNumber.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintReferenceNumber.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CrystalReport\PrintSingleSentiment.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintSingleSentiment.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CrystalReport\PrintSummaryReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PrintSummaryReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\form_login.resx">
+      <DependentUpon>form_login.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\form_sentiments_deleted.resx">
+      <DependentUpon>form_sentiments_deleted.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\form_sentiments_list_viewer.resx">
+      <DependentUpon>form_sentiments_list_viewer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modules\form_login_forgot_password.resx">
+      <DependentUpon>form_login_forgot_password.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Misc\form_keyboard_on_screen.resx">
+      <DependentUpon>form_keyboard_on_screen.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Resident\form_resident.resx">
+      <DependentUpon>form_resident.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Resident\form_resident_check_sentiment_status.resx">
+      <DependentUpon>form_resident_check_sentiment_status.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Resident\form_resident_reference_number.resx">
+      <DependentUpon>form_resident_reference_number.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Secretary\form_secretary.resx">
+      <DependentUpon>form_secretary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\form_myprofile.resx">
+      <DependentUpon>form_myprofile.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\form_sentiment_logs_view.resx">
+      <DependentUpon>form_sentiment_logs_view.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\form_message_view.resx">
+      <DependentUpon>form_message_view.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\User Control\MessageRowControl.resx">
+      <DependentUpon>MessageRowControl.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keyboard-icon-simple-design-free-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usericon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minimize.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="Resources\drag.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="loc.txt" />
+    <Content Include="NOTES MGA NEED PA AYUSIN.txt" />
+    <None Include="Resources\pieremovebgpreview.bmp" />
+    <None Include="Resources\brgy_logo-removebg-preview.png" />
+    <None Include="Resources\logo-removebg-preview.png" />
+    <None Include="Resources\down2-removebg-preview.png" />
+    <None Include="Resources\hide_password.png" />
+    <None Include="Resources\header.png" />
+    <None Include="Resources\bg0.jpg" />
+    <None Include="Resources\bg01.jpg" />
+    <None Include="Resources\list0-removebg-preview1.png" />
+    <None Include="Resources\back0-removebg-preview.png" />
+    <None Include="Resources\down0-removebg-preview.png" />
+    <None Include="Resources\edit0-removebg-preview.png" />
+    <Content Include="Resources\pieremovebgpreview.png" />
+    <None Include="Resources\up0-removebg-preview.png" />
+    <None Include="Resources\x-removebg-preview.png" />
+    <None Include="Resources\refresh-removebg-preview1.png" />
+    <None Include="Resources\search1.png" />
+    <None Include="Resources\refresh-removebg-preview.png" />
+    <None Include="Resources\tntlogo21.png" />
+    <None Include="Resources\user_o1.png" />
+    <None Include="Resources\user4 %282%29.png" />
+    <None Include="Resources\user2.png" />
+    <None Include="Resources\tntlogo.png" />
+    <None Include="Resources\tntlogo2.png" />
+    <None Include="Resources\tntlogo1.png" />
+    <None Include="Resources\whitebg.png" />
+    <None Include="Resources\view_password.png" />
+    <None Include="Resources\up2-removebg-preview.png" />
+    <None Include="Resources\sf3.jpg" />
+    <None Include="Resources\sf2.jpg" />
+    <None Include="Resources\sf1.jpg" />
+    <None Include="Resources\USER-removebg-preview.png" />
+    <None Include="Resources\list-removebg-preview.png" />
+    <None Include="Resources\clear_all_filters_40_x_40_px_-removebg-preview.png" />
+    <None Include="Resources\clear_filters.png" />
+    <None Include="Forms\CrystalReport\DataSet\TambayanNgTinigDataSet.xsc">
+      <DependentUpon>TambayanNgTinigDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Forms\CrystalReport\DataSet\TambayanNgTinigDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>TambayanNgTinigDataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Forms\CrystalReport\DataSet\TambayanNgTinigDataSet.xss">
+      <DependentUpon>TambayanNgTinigDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\secretary view.jpg" />
+    <None Include="Resources\back.png" />
+    <None Include="Resources\user-logout.png" />
+    <None Include="Resources\other_icons.png" />
+    <None Include="Resources\feedback.png" />
+    <None Include="Resources\complain.png" />
+    <None Include="Resources\suggestions.png" />
+    <None Include="Resources\denied.png" />
+    <None Include="Resources\resolved.png" />
+    <None Include="Resources\redirected.png" />
+    <None Include="Resources\process.png" />
+    <None Include="Resources\approval.png" />
+    <None Include="Resources\acknowledged.png" />
+    <None Include="Resources\submit.png" />
+    <None Include="Resources\check-box-with-check-sign.png" />
+    <None Include="Resources\check-box-empty.png" />
+    <None Include="Resources\pencil.png" />
+    <None Include="Resources\up.png" />
+    <None Include="Resources\down.png" />
+    <None Include="Resources\search-interface-symbol.png" />
+    <None Include="Resources\reference_number_bg_4.jpg" />
+    <None Include="Resources\reference_number_bg_3.jpg" />
+    <None Include="Resources\reference_number_bg.jpg" />
+    <None Include="Resources\minimize_2.jpg" />
+    <None Include="Resources\minimize_2.png" />
+    <None Include="Resources\sentiment_bg_2.jpg" />
+    <None Include="Resources\sentiment_bg.jpg" />
+    <None Include="Resources\kb_on_screen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
